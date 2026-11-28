@@ -1,0 +1,7 @@
+build/
+*.ppm
+results_mandelbrot.csv
+mandelbrot_time.png
+mandelbrot_speedup.png
+__pycache__/
+.venv/

@@ -1,0 +1,23 @@
+{
+  "version": 9,
+  "configurePresets": [
+    {
+      "name": "windows-cuda-release",
+      "displayName": "MSVC Release + CUDA",
+      "generator": "Visual Studio 18 2026",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CUDA_ARCHITECTURES": "120",
+        "CMAKE_CUDA_COMPILER": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/bin/nvcc.exe",
+        "CMAKE_CUDA_HOST_COMPILER": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows-cuda-release",
+      "configurePreset": "windows-cuda-release"
+    }
+  ]
+}
